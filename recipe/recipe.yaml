@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.1.4
+  version: "0.3.0"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/altimetry-io/altimetry_io-${{ version }}.tar.gz
-  sha256: ad61378420ba5972a3e43d52cccc86931738340352a89de1b49df9ba06887bab
+  sha256: 644f55df388a7fcaab9229a253d0f10c942fc2bef7347a2a1e8306497811b827
 
 build:
   noarch: python
